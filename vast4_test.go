@@ -60,6 +60,7 @@ func TestVAST4(t *testing.T) {
 		"v4.2_test/Video_Clicks_and_click_tracking-Inline-test.xml",
 		"v4.2_test/Viewable_Impression-test.xml",
 		"v4.2_test/Wrapper_Tag-test.xml",
+		"v4.0_test/Inline_Simple_macro.xml",
 	} {
 		testVAST4File(t, fn)
 	}
